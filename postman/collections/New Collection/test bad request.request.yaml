@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/api/usages
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"engineer_id\":1,\r
+
+    \    \"model_id\":6,\r
+
+    \    \"input_tokens\":-100,\r
+
+    \    \"output_tokens\":500,\r
+
+    \    \"purpose\":\"Testing\"\r
+
+    }"
+order: 3762

@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/api/ai/stream
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"sessionId\":\"1\",\r
+
+    \    \"message\":\"tell me a joke\"\r
+
+    }"
+order: 6338

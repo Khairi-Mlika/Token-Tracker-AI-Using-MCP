@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/api/ai/ask
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"sessionId\": \"1\",\r
+
+    \    \"message\": \"give me the max token of Nour Ben Salem\"\r
+
+    }"
+order: 5338
